@@ -6,7 +6,7 @@ In this project, we are developing a web application of used books sales for the
 
 
 ### User stories
-There are two user stories. 
+There are five user stories. 
 
 1. User story for sign up: As a user, I can sign up with my email address so that next time I can log in my account previously registered.
 
@@ -14,7 +14,9 @@ There are two user stories.
 
 3. User story for home page usage: As a user, I can browse all the selling posts information shown on the homepage so that I can choose to buy stuffs.
 
-4. 
+4. User story for posting information: As a seller, I can post my product information including description and price so that the product info will be shown on the homepage and buyer could contact me if he/she is interested in.
+
+5. User story for deleting post: As a seller, I can delete my posts I added before
 
 
 ### CRC cards and class diagrams
@@ -22,7 +24,7 @@ There are two user stories.
 
 
 
-Class diagrams line: [class diagrams](https://www.lucidchart.com/invitations/accept/c02d7695-501c-4f44-96c6-691f7210421b)
+Class diagrams link: [class diagrams](https://www.lucidchart.com/invitations/accept/c02d7695-501c-4f44-96c6-691f7210421b)
 
 
  
