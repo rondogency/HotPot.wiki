@@ -22,7 +22,7 @@ There are five user stories.
 ### CRC cards and class diagrams
 
 
-
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 
 Class diagrams and CRC cards link: [class diagrams](https://www.lucidchart.com/invitations/accept/c02d7695-501c-4f44-96c6-691f7210421b)
 
