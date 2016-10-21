@@ -2,7 +2,7 @@
 ## Course project of Advanced Software Engineering COMSW 4156
 
 ### Target
-In this project, we are developing a web application of used books sales for the students in Columbia University. The users are categorized into two groups the sellers and the buyers.  The sellers could sing up or log in to the web and post their books. There are coupling pictures for those used books for sale. On the other hand, the buyers could also sign up and log in to the web to browse the web and inquire for any used book that he/she is interested by posting a question.  
+In this project, we are developing a web application of used books sales for the students in Columbia University. The users are categorized into two groups the sellers and the buyers.  The sellers could sing up or log in to the web and post their books. There are coupling pictures for those used books for sale so that the users could obtain a first glance of the books. On the other hand, the buyers could also sign up and log in to the web to browse the web and inquire for any used book that he/she is interested by posting a question.  
 
 
 ### User stories
@@ -16,7 +16,7 @@ There are five user stories.
 
 4. User story for posting information: As a seller, I can post my product information including description and price so that the product info will be shown on the homepage and buyer could contact me if he/she is interested in.
 
-5. User story for deleting post: As a seller, I can delete my posts I added before
+5. User story for deleting post: As a seller, I can delete my posts I added before.
 
 
 ### CRC cards and class diagrams
@@ -24,7 +24,7 @@ There are five user stories.
 
 
 
-Class diagrams link: [class diagrams](https://www.lucidchart.com/invitations/accept/c02d7695-501c-4f44-96c6-691f7210421b)
+Class diagrams and CRC cards link: [class diagrams](https://www.lucidchart.com/invitations/accept/c02d7695-501c-4f44-96c6-691f7210421b)
 
 
  
