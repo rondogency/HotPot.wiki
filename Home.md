@@ -1,0 +1,28 @@
+#Welcome to the HotPot wiki!
+## Course project of Advanced Software Engineering COMSW 4156
+
+### Target
+In this project, we are developing a web application of used books sales for the students in Columbia University. The users are categorized into two groups the sellers and the buyers.  The sellers could sing up or log in to the web and post their books. There are coupling pictures for those used books for sale. On the other hand, the buyers could also sign up and log in to the web to browse the web and inquire for any used book that he/she is interested by posting a question.  
+
+
+### User stories
+There are two user stories. 
+
+1. User story for sign up: As a user, I can sign up with my email address so that next time I can log in my account previously registered.
+
+2. User story for log in: As a user, I can login in my personalized profile I previous signed up for so that I could visit all my information with this website.
+
+3. User story for home page usage: As a user, I can browse all the selling posts information shown on the homepage so that I can choose to buy stuffs.
+
+4. 
+
+
+### CRC cards and class diagrams
+
+
+
+
+Class diagrams line: [class diagrams](https://www.lucidchart.com/invitations/accept/c02d7695-501c-4f44-96c6-691f7210421b)
+
+
+ 
