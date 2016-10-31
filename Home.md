@@ -22,10 +22,10 @@ There are five user stories.
 ### CRC cards and class diagrams
 
 
-CRC cards:
+CRC card and Class diagrams:
 ![CRC CARDS](https://github.com/rondogency/HotPot/blob/master/img/ERD.png)
 
-Class diagrams:
+
 
 ![class diagrams](https://github.com/rondogency/HotPot/blob/master/img/class.png)
 
