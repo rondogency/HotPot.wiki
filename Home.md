@@ -18,14 +18,20 @@ There are five user stories.
 
 5. User story for deleting post: As a seller, I can delete my posts I added before.
 
+Requirement after first demo:
+
+6. User story for Log out: As a user, I can log out from my profile
+
+7. User story for Post with Image: As a seller, I can optionally include an image of the product when posting my product information so that the image will be shown in the homepage to the public.
+
+
 
 ### CRC cards and class diagrams
 
-
 CRC card and Class diagrams:
-![CRC CARDS](https://github.com/rondogency/HotPot/blob/master/img/Screen Shot 2016-10-31 at 11.03.04 AM.png)
+![Class Diagram](https://github.com/rondogency/HotPot/blob/master/img/class diagram.png)
+![CRC CARDS](https://github.com/rondogency/HotPot/blob/master/img/CRC.png)
 
-Class diagrams and CRC cards link: [class diagrams](https://www.lucidchart.com/invitations/accept/c02d7695-501c-4f44-96c6-691f7210421b)
 
 
  
