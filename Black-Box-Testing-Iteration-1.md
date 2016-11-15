@@ -12,7 +12,11 @@ post method
 
 delete method
 
-Product class is customized class and has 
+login method
+
+signup method
+
+Product class is customized class and has several methods and fields need to be checked by our test cases
 
 name field
 
