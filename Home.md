@@ -33,5 +33,22 @@ CRC card and Class diagrams:
 ![CRC CARDS](https://github.com/rondogency/HotPot/blob/master/img/CRC.png)
 
 
+### Testing
+
+In this testing, we conducted the black box testing for classes of product, signup/login, views, product delete function, and product add function.
+
+The boundary conditions for signup are as following:
+Password: maxlength="30"
+Email: maxlength="30
+
+The boundary conditions for product class are as following:
+name (book name): maxlength = "100", minlength="1"
+price : non netagtive
+
+
+
+
+
+
 
  
