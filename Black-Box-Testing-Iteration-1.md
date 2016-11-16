@@ -2,33 +2,33 @@ We need to design our test cases to check each equivalence partition and boundar
 
 Currently we have two classes: User class and Product class.
 
+
+
 User class is django built in class and has several methods and fields need to be checked by our test cases.
 
-username field requires a max length of 150 characters.
+username field requires a max length of 150 characters, so a length more than 150 should be invalid partition, and less than 150 should be valid partition.
 
-password field
+password field could contain arbitrary length of any characters, so all inputs are in valid partition.
 
-post method
+login method should be successful if inputs are valid and match a record in the database.
 
-delete method
+signup method should be successful inputs are valid and do not have a match to existing record in the database.
 
-login method
 
-signup method
 
 Product class is customized class and has several methods and fields need to be checked by our test cases
 
-name field
+name field requires a max length of 100 characters, so a length more than 150 should be invalid partition, and less than 100 should be valid partition.
 
-username field
+username field should have the same as username in User class.
 
-price field has 
+price field has a valid range from 0.0 to 1000000.0. Any price between will be in valid partition. Boundary conditions at 0.0 and 1000000.0 should be in invalid partition and need to be checked.
 
-description field
+description field requires a max length of 200 characters, so a length more than 200 should be invalid partition, and less than 200 should be valid partition.
 
-add product method
+add product method should be successful if the product fulfills the requirements of product fields, otherwise rejects post 
 
-delete product method
+delete product method should be successful if the product selected exists, otherwise rejects post
 
 
 
