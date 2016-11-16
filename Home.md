@@ -37,7 +37,7 @@ CRC card and Class diagrams:
 
 In this testing, we conducted the black box testing for classes of product, signup/login, views, product delete function, and product add function.
 
-The boundary conditions for signup are as following:
+The boundary conditions for signup/login are as following:
 Password: maxlength="30"
 Email: maxlength="30
 
