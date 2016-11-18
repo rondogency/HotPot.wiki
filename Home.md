@@ -2,7 +2,7 @@
 ## Course project of Advanced Software Engineering COMSW 4156
 
 ### Target
-In this project, we are developing a web application of used books sales for the students in Columbia University. The users are categorized into two groups the sellers and the buyers.  The sellers could sing up or log in to the web and post their books. There are coupling pictures for those used books for sale so that the users could obtain a first glance of the books. On the other hand, the buyers could also sign up and log in to the web to browse the web and inquire for any used book that he/she is interested by posting a question.  
+In this project, we are developing a web application of used books sales for the students in Columbia University. The users are categorized into two groups the sellers and the buyers.  The sellers could sing up or log in to the web and post their books. There are coupling pictures for those used books for sale so that the users could obtain a first glance of the books. On the other hand, the buyers could also sign up and log in to the web to browse the web and inquire for any used book that he/she is interested by posting a prduct.  
 
 
 ### User stories
@@ -26,24 +26,12 @@ Requirement after first demo:
 
 
 
-### CRC cards and class diagrams
+### class diagrams
 
-CRC card and Class diagrams:
+Class diagrams:
 ![Class Diagram](https://github.com/rondogency/HotPot/blob/master/img/d.png?raw=true)
 ![CRC CARDS](https://github.com/rondogency/HotPot/blob/master/img/c.png?raw=true)
 
-
-### Testing
-
-In this testing, we conducted the black box testing for classes of product, signup/login, views, product delete function, and product add function.
-
-The boundary conditions for signup/login are as following:
-Password: maxlength="30"
-Email: maxlength="30
-
-The boundary conditions for product class are as following:
-name (book name): maxlength = "100", minlength="1"
-price : non netagtive
 
 
 
