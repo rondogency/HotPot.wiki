@@ -34,8 +34,8 @@ In this project, we are developing a web application of used books sales for the
 ### class diagrams
 
 Class diagrams:
-![Class Diagram](https://github.com/rondogency/HotPot/blob/master/img/d.png?raw=true)
-![CRC CARDS](https://github.com/rondogency/HotPot/blob/master/img/c.png?raw=true)
+![Class Diagram](https://github.com/rondogency/HotPot/blob/master/img/diagram.png?raw=true)
+
 
 
 
