@@ -30,7 +30,7 @@ Requirement after first demo:
 
 CRC card and Class diagrams:
 ![Class Diagram](https://github.com/rondogency/HotPot/blob/master/img/b.png?raw=true)
-![CRC CARDS](https://github.com/rondogency/HotPot/blob/master/img/a.png?raw=true)
+![CRC CARDS](https://github.com/rondogency/HotPot/blob/master/img/c.png?raw=true)
 
 
 ### Testing
