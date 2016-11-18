@@ -6,7 +6,6 @@ In this project, we are developing a web application of used books sales for the
 
 
 ### User stories
-There are five user stories. 
 
 1. User story for sign up: As a user, I can sign up with my email address so that next time I can log in my account previously registered.
 
@@ -18,13 +17,19 @@ There are five user stories.
 
 5. User story for deleting post: As a seller, I can delete my posts I added before.
 
-Requirement after first demo:
-
 6. User story for Log out: As a user, I can log out from my profile
 
 7. User story for Post with Image: As a seller, I can optionally include an image of the product when posting my product information so that the image will be shown in the homepage to the public.
 
+8. User Story for Edit Post: As a seller, I can edit information of the my previous posts so that I can change the details like price of my posting
 
+9. User Story for Label Category: As a seller, I can post product with a category label so that users could easily filter what they want by label
+
+10. User Story for Filter Category: As a user, I can filter all the posts by selecting certain labels so that I could easily get what I am interested in
+
+11. User Story for HTTP Security: (Non Functional Requirement) As a developer, I must ensure if someone sends arbitrary HTTP request to the website, either valid or invalid, the system won't get broken
+
+12. User Story for Unit Testing: (Non Functional Requirement) As a developer, I need more black box unit testing cases to accompany the development work
 
 ### class diagrams
 
